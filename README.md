@@ -42,4 +42,4 @@
 
 [![GitHub Streak](http://github-readme-streak-stats.herokuapp.com?user=tmquan2002&theme=tokyonight&hide_border=true&stroke=89B8EB3C)](https://git.io/streak-stats)
 
-[![Top Langs](https://github-stats-extended.vercel.app/api/top-langs/?username=tmquan2002)](https://github.com/stats-organization/github-stats-extended)
+[![Top Langs](https://github-stats-extended.vercel.app/api/top-langs/?username=tmquan2002&layout=compact&theme=merko&hide_border=true&theme_light=light_github&theme_dark=dark_github)](https://github.com/stats-organization/github-stats-extended)
