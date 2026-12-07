@@ -38,7 +38,7 @@
 ---
 
 ### :fire: My Stats :
-[![GitHub Stats](https://github-readme-stats.vercel.app/api?username=tmquan2002&layout=compact&theme=synthwave&hide_border=true)](https://github.com/anuraghazra/github-readme-stats)
+[![GitHub Stats](https://github-stats-extended.vercel.app/api?username=tmquan2002&layout=compact&theme=synthwave&hide_border=true)](https://github.com/stats-organization/github-stats-extended)
 
 [![GitHub Streak](http://github-readme-streak-stats.herokuapp.com?user=tmquan2002&theme=tokyonight&hide_border=true&stroke=89B8EB3C)](https://git.io/streak-stats)
 
